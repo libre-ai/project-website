@@ -38,7 +38,7 @@ describe("parsePinnedSources (G2 : chaque lecture est épinglée à un SHA et à
   });
 
   test("the committed pins are all valid", () => {
-    expect(parsePinnedSources(cardSources)).toHaveLength(15);
+    expect(parsePinnedSources(cardSources)).toHaveLength(14);
   });
 });
 
