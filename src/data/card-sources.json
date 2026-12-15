@@ -20,11 +20,6 @@
     "sha256": "9dd8b377aec35d5c30dd4580f572d69e5cedc6b52bcc3bff30da178b0760d012"
   },
   {
-    "repository": "travel-itinerary-planner",
-    "sha": "cce55b6edafcd4655f014a4d39eae6ab96b741d6",
-    "sha256": "a8fe8fba5ad73f728c7c03b476616f6e057661517dbf680787bda0c0bce16a8d"
-  },
-  {
     "repository": "application-development-toolkit",
     "sha": "57b5ea592c28270101880b44883d17e4a77f56a5",
     "sha256": "5ef3b8acb07796aaee84fcd132c4e85412c4f057dbfe67d8b032b8732e16558a"

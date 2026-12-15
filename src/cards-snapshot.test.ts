@@ -51,7 +51,7 @@ describe("the committed snapshot", () => {
     );
     const report = verifyCardSnapshot(parsePinnedSources(cardSources), files);
     expect(report.violations).toEqual([]);
-    expect(report.examined).toBe(15);
-    expect(files).toHaveLength(15);
+    expect(report.examined).toBe(14);
+    expect(files).toHaveLength(14);
   });
 });

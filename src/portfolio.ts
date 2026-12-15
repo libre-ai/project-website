@@ -35,7 +35,6 @@ const repositories: Readonly<Record<Group, readonly string[]>> = {
     "ai-model-policy",
     "learning-session-facilitation",
     "personal-knowledge-workspace",
-    "travel-itinerary-planner",
   ],
   components: [
     "application-development-toolkit",
@@ -51,6 +50,7 @@ const repositories: Readonly<Record<Group, readonly string[]>> = {
   project: [".github", "project-website", "project-governance"],
 };
 const groups: readonly Group[] = ["products", "components", "project"];
+const expectedCount = groups.reduce((count, group) => count + repositories[group].length, 0);
 
 function object(value: unknown, keys: readonly string[]): Record<string, unknown> {
   if (value === null || typeof value !== "object" || Array.isArray(value))
@@ -80,7 +80,7 @@ export function parsePortfolio(value: unknown): Portfolio {
   if (
     input.schemaVersion !== "libre-ai.portfolio.v1" ||
     !Array.isArray(input.items) ||
-    input.items.length !== 17
+    input.items.length !== expectedCount
   )
     throw new Error("portfolio.scope_invalid");
   const seen = new Set<string>();
